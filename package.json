@@ -3,12 +3,12 @@
   "description": "papergraph-ui",
   "version": "0.0.1",
   "scripts": {
-    "dev": "sapper dev",
+    "dev": "node init && sapper dev",
     "css:watch": "postcss static/tailwind.css -o static/build.css -w",
     "css:build": "NODE_ENV=production postcss static/tailwind.css -o static/build.css",
-    "build": "yarn css:build && sapper build --legacy",
+    "build": "node init && yarn css:build && sapper build --legacy",
     "export": "yarn css:build && sapper export --legacy",
-    "start": "node __sapper__/build",
+    "start": "node init && node __sapper__/build",
     "cy:run": "cypress run",
     "cy:open": "cypress open",
     "test": "run-p --race dev cy:run"
@@ -42,7 +42,7 @@
     "rollup-plugin-svelte": "^5.0.1",
     "rollup-plugin-terser": "^5.3.0",
     "sapper": "^0.27.0",
-    "svelte": "^3.0.0",
+    "svelte": "^3.49.0",
     "tailwindcss": "^1.4.6"
   }
 }

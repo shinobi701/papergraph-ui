@@ -6,3 +6,4 @@ yarn-error.log
 /__sapper__/
 
 static/build.css
+config.bat
